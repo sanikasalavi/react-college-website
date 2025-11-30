@@ -16,7 +16,7 @@ export default function Hero() {
       <div className="hero-text">
         <h1 className="hero-title">We ensure better education for a better world</h1>
         <p className="hero-sub">
-          Our cutting-edge curriculum is designed to empower students with the knowledge, skills, and experiences needed to excel in the dynamic field of education.
+          A skill-focused curriculum that empowers students for success in modern education.
         </p>
 
         <div className="hero-ctas">

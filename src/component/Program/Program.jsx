@@ -26,7 +26,6 @@ const cards = [
                 <p className="prog-desc">{c.desc}</p>
                 <div className="prog-actions">
                   <a className="prog-link" href="#contact">Apply</a>
-                  <button className="btn btn-ghost">Details</button>
                 </div>
               </div>
             </div>

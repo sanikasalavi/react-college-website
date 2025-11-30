@@ -7,11 +7,11 @@ import menuIcon from "../../assests/menu-icon.png";
 
 export default function Navbar() {
   const [sticky, setSticky] = useState(false);
-  const [mobileMenu, setMobileMenu] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
 
-  // Toggle mobile menu
+  // Toggle menu
   const toggleMenu = () => {
-    mobileMenu ? setMobileMenu(false) : setMobileMenu(true);
+    menuOpen ? setMenuOpen(false) : setMenuOpen(true);
   };
 
   // Handle scroll effect
@@ -34,13 +34,14 @@ export default function Navbar() {
       
       <img src={logo} alt="logo" className="logo" />
       
-      <ul className={mobileMenu ? "" : "hide-mobile-menu"}>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#programs">Program</a></li>
-        <li><a href="#about">About us</a></li>
-        <li><a href="#campus">Campus</a></li>
-        <li><a href="#testimonials">Testimonials</a></li>
-        <li><button className="btn">Contact us</button></li>
+      <ul className={menuOpen ? "" : "hide-menu"}>
+        <li className="close-menu"><button onClick={toggleMenu}>×</button></li>
+        <li><a href="#home" onClick={toggleMenu}>Home</a></li>
+        <li><a href="#programs" onClick={toggleMenu}>Program</a></li>
+        <li><a href="#about" onClick={toggleMenu}>About us</a></li>
+        <li><a href="#campus" onClick={toggleMenu}>Campus</a></li>
+        <li><a href="#testimonials" onClick={toggleMenu}>Testimonials</a></li>
+        <li><a href="#contact" onClick={toggleMenu}>Contact us</a></li>
       </ul>
       
       <img 

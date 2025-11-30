@@ -1,9 +1,10 @@
 import React from "react";
 import "./About.css";
 
-// 1. Import the image
-import aboutImg from "../../assests/about.png";
-import playIcon from "../../assests/play-icon.png"; // Optional: Add this if you want the play button overlay later
+// 1. Import the image (fixed folder name)
+import aboutImg from "../../assets/about.png";
+
+// Removed unused playIcon import
 
 export default function About(){
   return (
