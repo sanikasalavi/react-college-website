@@ -2,7 +2,8 @@ import React from "react";
 import "./About.css";
 
 // 1. Import the image (fixed folder name)
-import aboutImg from "../../assets/about.png";
+import aboutImg from "../../assests/about.png";
+
 
 // Removed unused playIcon import
 
@@ -11,9 +12,11 @@ export default function About(){
     <section id="about" className="section">
       <div className="container about-container">
         
+        
         {/* Left Side: Image */}
         <div className="about-left">
-          <img src={aboutImg} alt="about" className="about-img" />
+          <img src={aboutImg} alt="About" className="about-img" />
+
           {/* If you want a play icon overlay, you can add it here later */}
         </div>
 
@@ -37,7 +40,7 @@ export default function About(){
             <button className="btn btn-primary">Explore Campus</button>
           </div>
         </div>
-        
+  
       </div>
     </section>
   );

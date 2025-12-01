@@ -6,3 +6,27 @@
 .prog-desc { color:#6B7280; font-size:13px; }
 .prog-actions { display:flex; justify-content:center; align-items:center; margin-top:6px; }
 .prog-link { color:white; font-weight:600; text-decoration:none; background:#0B74FF; border-radius:25px; padding:8px 16px; display:inline-block; }
+
+
+.prog-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.contact-btn {
+ padding: 10px 28px;          /* controls height & width */
+  border-radius: 50px;         /* makes edges fully rounded */
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  display: inline-block;
+  
+}
+
+.contact-btn:hover {
+  background: #005fcc;
+}
+

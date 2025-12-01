@@ -5,9 +5,14 @@
 
 /* Header Styling */
 .title-box {
-    text-align: center;
-    margin-bottom: 50px;
+  .title-box {
+  text-align: left;
+  margin-left: 52%;
 }
+
+}
+
+
 .title-box p {
     color: #212EA0;
     font-size: 15px;
